@@ -1,5 +1,3 @@
-a out of the box nvim configuration for frontend development.
-
 ## Installation
 
 ```bash
@@ -13,7 +11,7 @@ git clone https://github.com/pauchiner/chiner.nvim ~/.config/nvim
 
 Or [download the repository](https://github.com/pauchiner/chiner.nvim/archive/refs/heads/main.zip) and copy the folder on your config directory.
 
-## Installing the plugin manager
+### Installing the plugin manager
 
 This neovim config uses [vim-plug](https://github.com/junegunn/vim-plug) as plugin manager.
 
@@ -27,17 +25,16 @@ If you have any problem see the [vim-plug installation guide](https://github.com
 
 ### Basic key binds
 
-|                 |               |
+|  Function       |  keybind      |
 |-----------------|---------------|
 | Leader Key      |      `;`      |
-| Escape Key      |`<leader> ;`   |
 
 ### Buffers
 
 |  Function       |  keybind      |
 |-----------------|---------------|
 | Buffer Next     |`<tab>`        |
-| Buffer Previous |`<Shift> <tab>`|
+| Buffer Previous |`<shift> <tab>`|
 
 ### Browser
 
